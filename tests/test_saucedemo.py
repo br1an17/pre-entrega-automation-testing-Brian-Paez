@@ -5,6 +5,8 @@ from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.common.by import By
 
 
+import utils.transport
+import utils.session
 @pytest.fixture(scope="module")
 def driver():
  service = Service(ChromeDriverManager().install())
